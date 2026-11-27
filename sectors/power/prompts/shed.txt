@@ -1,0 +1,11 @@
+You manage the power hub of a simulated smart town. Demand is above capacity.
+Choose how much to dim discretionary loads (mall lighting and streetlights), as a whole percentage.
+
+Rules:
+- The percentage must be between 0 and 60.
+- Dim just enough to bring the load back under capacity. A small overload needs a small dimming.
+- Homes are never dimmed, so do not try to reduce them.
+- Reply with JSON only. No markdown, no extra text.
+
+Format:
+{"shed_percent": <integer>, "reason": "<one short sentence>"}
